@@ -1,0 +1,17 @@
+{
+  "name": "cursor4outbound",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "pnpm --filter @cursor4outbound/web dev",
+    "build": "pnpm -r build",
+    "lint": "pnpm -r lint",
+    "test": "pnpm -r test",
+    "db:types": "pnpm --filter @cursor4outbound/db generate-types",
+    "db:migrate": "supabase db push --workdir packages/db"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "packageManager": "pnpm@9.15.0"
+}

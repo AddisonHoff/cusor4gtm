@@ -1,0 +1,24 @@
+{
+  "name": "@cursor4outbound/agent",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts",
+    "./tools": "./src/tools.ts"
+  },
+  "dependencies": {
+    "@cursor4outbound/db": "workspace:*",
+    "@cursor4outbound/integrations": "workspace:*",
+    "ai": "^6.0.116",
+    "zod": "^3.24.1"
+  },
+  "scripts": {
+    "build": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.8.6",
+    "typescript": "^5.7.3"
+  }
+}

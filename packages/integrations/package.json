@@ -1,0 +1,25 @@
+{
+  "name": "@cursor4outbound/integrations",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts",
+    "./apollo": "./src/apollo/index.ts",
+    "./smartlead": "./src/smartlead/index.ts",
+    "./crypto": "./src/crypto.ts"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "build": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@cursor4outbound/db": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "^22.8.6",
+    "typescript": "^5.7.3",
+    "vitest": "^3.0.5"
+  }
+}
